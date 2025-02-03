@@ -104,6 +104,8 @@ Tools
 -	[Mesos](https://mesos.apache.org/)
 -	[Mesosphere](https://mesosphere.com/)
 -	[Swarm](https://docs.docker.com/swarm/)
+-   [Meshery](https://github.com/meshery/meshery) - A CNCF project that facilitates the collaborative design and operation of Kubernetes-based infrastructure.  
+-   [Kanvas](https://kanvas.new) - A visual infrastructure management and operations platform for Kubernetes.
 
 ### Source Control
 
