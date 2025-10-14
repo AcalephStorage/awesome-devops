@@ -127,6 +127,7 @@ Tools
 -	[Shippable](https://app.shippable.com/)
 -	[Travis](https://travis-ci.org/)
 -	[Gitlab CI](https://about.gitlab.com/)
+-   [GitHub Workflows Assistant](https://github.com/puzl-cloud/github-workflow-assistant) - Bulk edit GitHub Actions workflows across repositories and branches via a UI.
 
 ### Incident Management
 
