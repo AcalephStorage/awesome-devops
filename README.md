@@ -135,6 +135,10 @@ Tools
 - [VictorOps](https://victorops.com/)
 - [PagerDuty](https://www.pagerduty.com/)
 
+### APM & Testing
+
+- [BitDive](https://bitdive.io/) - APM for Java/Kotlin with distributed tracing, runtime profiling, and zero-code integration testing
+
 Misc
 ----
 
