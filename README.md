@@ -135,6 +135,7 @@ Tools
 - [VictorOps](https://victorops.com/)
 - [PagerDuty](https://www.pagerduty.com/)
 
+- [What Broke Today](https://whatbroke.today/) - AI-powered outage aggregator tracking 100+ cloud services with real-time Telegram alerts
 Misc
 ----
 
